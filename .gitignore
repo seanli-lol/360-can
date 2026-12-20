@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+._*
+
+# Arduino / ESP32 build artifacts
+build/
+*.bin
+*.elf
+*.map
+*.partitions.bin
+*.bootloader.bin
+
+# Editors & logs
+.vscode/
+*.swp
+*.swo
+*.log
