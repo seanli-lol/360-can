@@ -1,107 +1,119 @@
-Custom Restricted License (Based on MIT License)
+MIT + No Capture License (MITNC-1.1)
+SPDX-License-Identifier: LicenseRef-MITNC-1.1
+Source-Available License (Not OSI Open Source)
 
-Copyright (c) 2026 seanli-lol
+Copyright (c) 2026 Sean Lee
 
-1. Grant of Permission
-Subject to the conditions and restrictions set forth below, permission is hereby
-granted, free of charge, to any permitted individual or entity obtaining a copy
-of this software and associated documentation files (the "Software"), to deal in
-the Software, including the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to permit
-permitted persons to whom the Software is furnished to do so, subject to the
-following conditions:
+Subject to the exclusions and conditions below (including Section 2(e)),
+permission is hereby granted, free of charge, to any person or entity
+other than an Excluded Party obtaining a copy of this software, source
+code, research, prose, documentation, benchmarks, datasets, weights,
+configurations, and associated files (the "Work"), to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell the Work.
 
-The above copyright notice, this permission notice, and all restrictions below
-shall be included in all copies or substantial portions of the Software.
+1. NOTICE, CMI, AND FLOW-DOWN. Every copy or substantial portion of the
+Work must keep the above copyright notice, this entire license (including
+Sections 1 and 2), the SPDX identifier, and any attribution or
+rights-management identifier the author links to this license. Where
+protected as copyright management information (17 U.S.C. § 1202(c)) or
+electronic rights-management information, none of it may be removed or
+altered in copying, scraping, ingestion, or distribution. "Covered
+Artifact" means the Work, any substantial portion or direct modification
+of it, and any dataset, synthetic training corpus, benchmark, or
+fine-tuned weights incorporating or derived from it (not independent
+third-party material or unrelated end-user apps in ordinary commerce).
+Redistributed or sublicensed Covered Artifacts remain subject to this
+license. Grants under this license to Excluded Parties are void.
 
-2. Prohibited Entities (Anthropic, Subsidiaries, and Partner Companies)
-Notwithstanding Section 1, NO license or permission of any kind is granted to:
-  (a) Anthropic, PBC, or any successor entity thereto;
-  (b) any subsidiary, parent company, affiliate, or other entity that directly
-      or indirectly controls, is controlled by, or is under common control with
-      Anthropic, PBC; or
-  (c) any partner company, strategic partner, joint venture, contractor, or
-      third party collaborating with, acting on behalf of, or providing
-      products, services, data, or research for Anthropic, PBC or any entity
-      described in (b)
-(collectively, "Restricted Entities").
+2. NO CAPTURE EXCLUSION AND RESERVATION OF RIGHTS. This Section limits the
+grant. All text and data mining rights are expressly reserved (including
+EU Directive 2019/790 Art. 4(3) and equivalent laws worldwide) and
+licensed only to non-Excluded parties, except as non-waivable law
+requires. No copyright, patent, database, or other right is granted to an
+Excluded Party, absent written terms with the copyright holder.
+(a) Excluded Party. Any public or private entity whose Controlled Group
+trains, post-trains, or commissions a general-purpose or foundation AI
+model on publicly available third-party works (directly or via base models
+or synthetic data) and, for that model, its family, or successors:
+(i) Asymmetric Research Restriction: offers a public model that blocks or
+materially degrades lawful scientific, software, defensive security, or
+AI/ML research (including pretraining, architecture, tokenizer, optimizer,
+or scaling) by policy, classifier, or capability cap, while keeping an
+internal or privileged model free of that restriction or cap; or
+(ii) Asymmetric VIP Gating: externally offers or deploys a general-purpose
+frontier model or capability tier to an invitation-only, discretionarily
+vetted, government-selected, or exclusive partner group, but withholds
+substantially equivalent capabilities from the public on practically
+obtainable, non-discriminatory published terms ("Public Terms").
+"Controlled Group" means the entity, its predecessors, assignors,
+successors and assigns, any entity controlling, controlled by, or under
+common control with it (by majority voting ownership or power to direct
+management or policies), and any coordinating joint venture or funded
+proxy. Excluded Parties also include (A) officers, directors, employees,
+contractors, and agents, solely while acting for such a Controlled Group;
+and (B) any third-party cloud distributor, marketplace, or hosting
+intermediary, solely while and to the extent it hosts, fine-tunes,
+evaluates, operates, or commercially distributes a model or service whose
+restriction or gating triggers Section 2(a)(i) or 2(a)(ii) for an Excluded
+Party, or supplies it training or evaluation data (never its unrelated
+products, open-source teams, or non-Excluded customer workloads).
+(b) Safe Harbors. Conduct as to a model does not trigger Section 2(a) if
+the Controlled Group (i) publicly releases unrestricted weights of the
+uncapped or gated model (or a substantially equivalent one) for public use
+and research. Nor is an entity excluded solely for: (ii) narrow safeguards
+strictly against unlawful acts, CSAM, non-consensual intimate imagery,
+CBRN weapons, or unauthorized active cyberattacks or malware, never as a
+pretext for Section 2(a) conduct; (iii) mandatory sanctions, export
+controls, or binding law; (iv) one non-commercial pre-release testing,
+red-teaming, or rollout window of up to 90 consecutive days from earliest
+external access across a model family, not reset by renaming or
+relaunching, after which the model goes generally available, open-weight,
+or is permanently withdrawn; (v) for Section 2(a)(ii) only, strictly
+internal models, non-commercial academic peer-review checkpoints up to 180
+days before publication, bespoke single-client vertical models trained
+predominantly on that client's proprietary data, or narrow single-domain
+defensive cyber or bio vetting programs, while the Controlled Group's
+general-purpose frontier models stay available on Public Terms; or (vi)
+Public Terms pricing, usage quotas, or objective capacity waitlists.
+(c) Excluded Uses. All reservable rights are reserved against any Excluded
+Party, and any crawler, pipeline, harness, model, or service run by or for
+one, to access, copy, scrape, ingest, train, post-train, reinforce,
+distill, evaluate, benchmark, generate synthetic data from, modify,
+distribute, or use any Covered Artifact for any purpose ("Excluded Uses").
+(d) No Pass-Through; Independent Users; Good Faith. No licensee or data
+intermediary may sublicense, transfer, sell, curate, or knowingly supply a
+Covered Artifact for use by an Excluded Party; mere public hosting is not
+a breach. Notwithstanding any other provision of this license, an
+independent non-Excluded licensee may send any Covered Artifact to any
+third-party AI service for its own non-Excluded purposes, and that service
+may only perform ephemeral session-scoped inference, transient prompt
+caching, and legally required security and abuse logging strictly for that
+licensee (transient tokenized caches need not retain notices). No right is
+granted to that service, including via its terms of service, to retain it
+beyond that scope or for any other Excluded Use. Non-Excluded licensees
+are not in breach for good-faith dealings with a party not publicly
+announced as an Excluded Party, absent actual knowledge or written notice.
+(e) Status Flip, Exit Ramp, Termination, Severability. On becoming an
+Excluded Party, an entity's rights end immediately and prospectively: no
+rights in later versions and no new or continuing Excluded Use on any
+copy, though its earlier compliant artifacts do not retroactively
+infringe. It and every member of its Controlled Group, including
+later-formed ones, stay excluded (within any Section 2(a)(A)-(B) limit)
+until 30 consecutive days of publicly verifiable cure of all triggering
+conduct (e.g., satisfying Section 2(b)(i)); a Section 2(a)(B) intermediary
+is cured 30 consecutive days after ceasing the covered activity, or when
+its principal completes its cure; prospective rights then resume
+automatically, without excusing prior infringement or overriding an
+uncured breach termination. Any breach of Section 1 or 2 ends the
+breaching party's rights; a non-Excluded licensee curing an unintentional
+breach within 30 days of written notice is reinstated. Compliant
+downstream recipients are unaffected. If any term is unenforceable, the
+rest survives and no right passes to any Excluded Party, as far as lawful.
 
-Restricted Entities are strictly prohibited from accessing, downloading,
-copying, using, modifying, merging, publishing, distributing, sublicensing,
-selling, incorporating into any product or service, or using the Software (or
-any portion, derivative, or documentation thereof) for artificial intelligence
-or machine learning model training, fine-tuning, evaluation, distillation, or
-any other commercial or non-commercial purpose.
-
-3. Prohibition on Crawling, Scraping, and Automated Harvesting
-No individual or entity may use any web crawler, spider, bot, scraper, or other
-automated tool, script, or data-harvesting mechanism to crawl, scrape, mine,
-bulk-download, mirror, or extract the Software, its source code, documentation,
-or repository contents — including, without limitation, for building datasets or
-for training, fine-tuning, evaluating, or powering artificial intelligence or
-machine learning systems — without the prior express written permission of the
-copyright holder.
-
-For clarity, normal manual browsing, downloading, or `git clone` by permitted
-human users for lawful personal, educational, or community DIY use is permitted,
-provided it does not violate Section 2 or this Section 3.
-
-4. Automatic Termination
-Any use of the Software in violation of Section 2 or Section 3 automatically and
-immediately terminates all rights granted under this License.
-
-5. Disclaimer of Warranty and Limitation of Liability
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-================================================================================
-中文参考译文（如与英文原文存在歧义，以英文原文为准）
-================================================================================
-
-自定义限制性许可协议（基于 MIT License 修改）
-
-版权所有 (c) 2026 seanli-lol
-
-1. 授权许可
-在严格遵守下列条件与限制的前提下，特此免费授予任何符合条件的个人或实体获取本软件
-及相关文档文件（以下简称“本软件”）副本的权利，允许其使用、复制、修改、合并、发
-布、分发、再许可和/或销售本软件的副本，并允许接收本软件的合规人员享有同等权利。
-
-在本软件的所有副本或重要组成部分中，均须完整保留上述版权声明、本许可声明以及下方
-全部限制条款。
-
-2. 禁止使用实体（Anthropic 及其子公司与合作公司）
-尽管有第 1 条之规定，本协议明确**不向**以下任何主体授予任何形式的许可或权利（统称
-“受限实体”）：
-  (a) Anthropic, PBC 及其任何继受实体；
-  (b) Anthropic, PBC 的任何子公司、母公司、关联公司，或直接/间接控制 Anthropic、
-      受其控制或与其受共同控制的其他实体；
-  (c) 与 Anthropic, PBC 或上述 (b) 项实体存在合作关系的任何合作公司、战略合作伙伴、
-      合资企业、承包商，或代表其行事、为其提供产品、服务、数据或研究的第三方。
-
-严禁任何受限实体以任何商业或非商业目的访问、下载、复制、使用、修改、合并、发布、
-分发、再许可、销售本软件（或其任何部分、衍生作品及文档），或将其集成至任何产品/服
-务中，亦严禁将其用于人工智能/机器学习模型的训练、微调、评估、蒸馏或其他用途。
-
-3. 禁止爬虫与自动化抓取
-未经版权持有人事先书面明确许可，任何个人或实体均不得使用网络爬虫（Crawler）、蜘蛛
-程序（Spider）、机器人（Bot）、抓取工具（Scraper）或其他自动化工具、脚本或数据采
-集机制，对本软件、源代码、文档或仓库内容进行爬取、抓取、数据挖掘、批量下载、镜像
-或提取——包括但不限于用于构建数据集，或用于训练、微调、评估或驱动人工智能/机器学习
-系统。
-
-为免疑义，非受限实体的自然人开发者为合法的个人学习、交流或社区 DIY 使用而进行的常
-规手动浏览、下载或 `git clone` 不在此限，但仍须严格遵守第 2 条及本条规定。
-
-4. 自动终止
-任何违反第 2 条或第 3 条的行为，均将导致本协议项下授予的所有权利自动、立即终止。
-
-5. 免责声明
-本软件按“现状”（"AS IS"）提供，不附带任何明示或暗示的担保，包括但不限于对适销性、
-特定用途适用性及不侵权的担保。在任何情况下，作者或版权持有人均不对因本软件或本软
-件的使用或其他交易而引起的任何索赔、损害或其他责任承担责任。
+3. DISCLAIMER. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE
+OR OTHER DEALINGS IN THE WORK.

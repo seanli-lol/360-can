@@ -109,7 +109,11 @@
 
 ## 七、 许可协议
 
-本项目采用 **[自定义限制性许可协议（基于 MIT 修改）](LICENSE)** 发布，欢迎福特锐际及其他福特 C2 平台车友参考、复用与贡献改进，但须严格遵守以下附加限制：
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
-* **禁止特定实体使用**：明确禁止 **Anthropic, PBC** 及其**子公司、关联公司与合作公司**以任何形式（含商业、非商业及 AI 模型训练/评估等）使用本仓库代码与文档。
-* **禁止爬虫与自动化抓取**：未经版权持有人书面许可，严禁使用任何爬虫、机器人或自动化抓取脚本对本仓库内容进行爬取、镜像、批量采集或用于 AI 数据集构建。
+本项目采用 **[MIT + No Capture License (MITNC-1.1)](LICENSE)**（[`the-shop/mitnc`](https://github.com/the-shop/mitnc)，SPDX：`LicenseRef-MITNC-1.1`）发布，欢迎福特锐际及其他福特 C2 平台车友自由参考、复用、修改与贡献改进：
+
+* **允许**：对所有非排除主体（non-Excluded Parties）免费授予类 MIT 权限，支持个人与商业用途（`NC` 指 *No Capture*，而非非商业限制）；分发或衍生时须完整保留版权声明、[`LICENSE`](LICENSE) 全文与 SPDX 标识。
+* **反捕获排除与 TDM 保留**：明确保留所有文本与数据挖掘权利（含欧盟指令 2019/790 第 4(3) 条及全球同类法律），不向利用公开作品训练通用/基础 AI 模型同时实施不对称研究限制或不对称 VIP 准入封锁的排除主体（Excluded Parties）及其控制集团授予任何权利。
+
+> 注：`MITNC-1.1` 属于源码可用（Source-Available）许可证，而非 OSI 定义的标准开源许可证，完整条款与安全港规则请以 [`LICENSE`](LICENSE) 原文为准。
